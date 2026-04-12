@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoDrive | Future of Sustainability</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="logo-container">
+            <h2 class="logo-text" onclick="window.scrollTo(0,0)">ECO<span>DRIVE</span></h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#events">Events</a>
+            <a href="#drives">Drives</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="btn-nav">Join Movement</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content-wrapper" data-aos="zoom-out" data-aos-duration="1500">
+            <span class="badge-mini" style="border-color: white; color: white; margin-bottom: 20px;">
+                ECO-CONSCIOUS INITIATIVE 2026
+            </span>
+            
+            <h1>Heal the <br> <span class="gradient-text">Habitat</span></h1>
+            
+            <p class="hero-description">
+                Empowering the next generation of innovators to solve global climate challenges through actionable drives.
+            </p>
+
+            <div class="hero-btns">
+                <button class="btn primary" onclick="goToRegister()">Get Started</button>
+                <button class="btn secondary" onclick="document.getElementById('drives').scrollIntoView()">View Drives</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div id="welcomeContainer" class="container" style="display:none; margin-top: 20px;">
+             <div class="welcome-wrap glass-content" style="padding: 20px; border-left: 5px solid var(--secondary);">
+                <p id="welcomeMsg" class="welcome"></p>
+             </div>
+        </div>
+
+        <section id="about" data-aos="fade-up">
+            <div class="section-header">
+                <span class="badge-mini">Our Mission</span>
+                <h2>Driving Climate Action</h2>
+            </div>
+            <p class="about-p" style="max-width: 800px; font-size: 1.1rem; color: var(--slate);">
+                EcoDrive is more than a festival; it's a launchpad for environmental change.
+                We bridge the gap between student innovation and real-world ecological impact through 
+                decentralized sustainable solutions.
+            </p>
+        </section>
+
+        <section class="impact-section">
+            <div class="impact-grid">
+                <div class="impact-content" data-aos="fade-right">
+                    <h2>Sustainability Through Innovation</h2>
+                    <p>We work closely with local student communities to solve urban ecological challenges using energy-efficient technologies and data-driven research.</p>
+                    <a href="register.html" class="impact-link">Join our next field drive →</a>
+                </div>
+                <div class="impact-image" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80" 
+                         alt="Community Impact" style="width:100%; border-radius:4px; box-shadow: 0 20px 40px rgba(0,0,0,0.3);">
+                </div>
+            </div>
+        </section>
+
+        <section id="events">
+            <div class="section-header" data-aos="fade-up">
+                <span class="badge-mini">What's Happening</span>
+                <h2>Event Highlights</h2>
+            </div>
+
+            <div class="bento-grid">
+                <div class="card glass" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon">🌍</div>
+                    <h3>Workshops</h3>
+                    <p>Hands-on sessions on carbon footprint reduction and renewable tech.</p>
+                </div>
+                <div class="card glass" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon">📊</div>
+                    <h3>Research</h3>
+                    <p>Presenting data-driven solutions for urban sustainability in Pune.</p>
+                </div>
+                <div class="card glass" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon">🛍</div>
+                    <h3>Green Expo</h3>
+                    <p>Showcasing the latest in biodegradable materials and sustainable fashion.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="drives">
+            <div class="section-header" data-aos="fade-up">
+                <span class="badge-mini">On The Field</span>
+                <h2>Active Drives</h2>
+            </div>
+            <div class="bento-grid">
+                <a href="tree_plantation.html" class="card-link">
+                    <div class="card drive-card" data-aos="zoom-in"
+                        style="background: linear-gradient(rgba(59, 27, 21, 0.4), rgba(59, 27, 21, 0.9)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800') center/cover;">
+                        <div class="drive-overlay">
+                            <h3>🌱 Tree Plantation</h3>
+                            <p>Restoring local biodiversity and heritage greens.</p>
+                            <span class="btn-text">View Details</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="cleanup.html" class="card-link">
+                    <div class="card drive-card" data-aos="zoom-in" data-aos-delay="100"
+                        style="background: linear-gradient(rgba(59, 27, 21, 0.4), rgba(59, 27, 21, 0.9)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=800') center/cover;">
+                        <div class="drive-overlay">
+                            <h3>🧹 Clean-Up</h3>
+                            <p>Reviving public waterways and urban spaces.</p>
+                            <span class="btn-text">View Details</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="recycling.html" class="card-link">
+                    <div class="card drive-card" data-aos="zoom-in" data-aos-delay="200"
+                        style="background: linear-gradient(rgba(59, 27, 21, 0.4), rgba(59, 27, 21, 0.9)), url('https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&q=80&w=800') center/cover;">
+                        <div class="drive-overlay">
+                            <h3>♻️ Recycling</h3>
+                            <p>Implementation of zero-waste management systems.</p>
+                            <span class="btn-text">View Details</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="schedule-section" data-aos="fade-up">
+            <div class="section-header">
+                <span class="badge-mini">The Plan</span>
+                <h2>The Roadmap</h2>
+            </div>
+            <div class="timeline" style="margin-top: 40px;">
+                <div class="t-item" style="border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 10px; background: var(--white);">
+                    <strong style="color: var(--primary);">01</strong> Day 1 - Global Innovation Summit
+                </div>
+                <div class="t-item" style="border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 10px; background: var(--white);">
+                    <strong style="color: var(--primary);">02</strong> Day 2 - Community Field Drives
+                </div>
+                <div class="t-item" style="border-left: 4px solid var(--primary); padding: 20px; margin-bottom: 10px; background: var(--white);">
+                    <strong style="color: var(--primary);">03</strong> Day 3 - Awards & Future Planning
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <h2 class="logo-text" style="color: white; margin-bottom: 20px;">ECO<span>DRIVE</span></h2>
+            <p>© 2026 ECODRIVE — A Greener Future Together.</p>
+            <p style="margin-top: 10px;">Contact: ecodrive@gmail.com</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        function goToRegister() {
+            window.location.href = "register.html";
+        }
+
+        window.addEventListener("scroll", function () {
+            let nav = document.getElementById("navbar");
+            if (window.scrollY > 50) {
+                nav.classList.add("nav-scrolled");
+            } else {
+                nav.classList.remove("nav-scrolled");
+            }
+        });
+
+        // User Greeting Logic
+        let user = localStorage.getItem("username");
+        let userEvent = localStorage.getItem("event");
+        if (user && userEvent) {
+            const container = document.getElementById("welcomeContainer");
+            const msg = document.getElementById("welcomeMsg");
+            container.style.display = "block";
+            msg.innerHTML = `<span>Welcome back, <strong>${user}</strong>!</span> You are confirmed for the <strong>${userEvent}</strong>.`;
+        }
+    </script>
+</body>
+</html>

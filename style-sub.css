@@ -1,0 +1,180 @@
+:root {
+    /* SELCO Official Palette Harmony */
+    --primary: #B72025;      /* Brick Red */
+    --earth-dark: #3B1B15;   /* Deep Terracotta Brown */
+    --bg-creme: #F9F7F2;     /* Off-White Paper vibe */
+    --stone-grey: #1A1A1A;   /* Rich Black */
+    --white: #ffffff;
+    --border: #E5E1D8;       /* Muted warm border */
+    --secondary: #4CAF50;    /* Sustainability Green */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--bg-creme);
+    color: var(--stone-grey);
+    line-height: 1.8;
+}
+
+/* --- Hero Section --- */
+header {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    background-attachment: fixed;
+    position: relative;
+    border-bottom: 8px solid var(--primary); /* Signature SELCO top bar */
+}
+
+/* Overlays updated to use Earth Brown tones */
+.hero-tree {
+    background: linear-gradient(rgba(59, 27, 21, 0.7), rgba(59, 27, 21, 0.7)), 
+                url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80') center/cover;
+}
+
+.hero-cleanup {
+    background: linear-gradient(rgba(59, 27, 21, 0.7), rgba(59, 27, 21, 0.7)), 
+                url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80') center/cover;
+}
+
+.hero-recycle {
+    background: linear-gradient(rgba(59, 27, 21, 0.7), rgba(59, 27, 21, 0.7)), 
+                url('https://images.unsplash.com/photo-1532323544230-7191fd51bc1b?auto=format&fit=crop&q=80') center/cover;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.badge-mini {
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    padding: 6px 15px;
+    border-radius: 2px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+/* --- Content Container --- */
+.container {
+    max-width: 1100px;
+    margin: -60px auto 100px; /* Pulls content up over the hero */
+    padding: 0 25px;
+    position: relative;
+    z-index: 10;
+}
+
+.glass-content {
+    background: var(--white);
+    padding: 60px;
+    border-radius: 4px; /* Sharper corners */
+    box-shadow: 0 30px 60px rgba(59, 27, 21, 0.1);
+    border: 1px solid var(--border);
+}
+
+.content-block h2 {
+    color: var(--stone-grey);
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+/* Brick Red Underline */
+.content-block h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 5px;
+    background: var(--primary);
+    margin-top: 10px;
+}
+
+/* --- Bento Info Grid --- */
+.bento-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.info-box {
+    background: #FDFDFD;
+    padding: 40px;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+    transition: 0.3s ease;
+    border-left: 5px solid var(--border); /* Neutral left border */
+}
+
+.info-box h3 {
+    margin-bottom: 15px;
+    color: var(--earth-dark);
+    font-size: 1.3rem;
+    font-weight: 800;
+}
+
+.info-box:hover {
+    border-left-color: var(--primary); /* Red highlight on hover */
+    transform: translateY(-5px);
+}
+
+.upcoming {
+    border-top: 5px solid var(--primary);
+    background: var(--bg-creme);
+}
+
+/* --- Registration CTA --- */
+.final-cta {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid var(--border);
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--primary);
+    color: white;
+    padding: 18px 45px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #8e181c;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(183, 32, 37, 0.2);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 60px 0;
+    color: #888;
+    background: var(--stone-grey);
+}
+
+@media (max-width: 768px) {
+    .bento-info { grid-template-columns: 1fr; }
+    .glass-content { padding: 35px; }
+}

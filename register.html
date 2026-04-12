@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | EcoDrive</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="register-page">
+    <div class="glow glow-1"></div>
+
+    <nav id="navbar" class="nav-scrolled">
+        <div class="logo-container">
+            <h2 class="logo-text">ECO<span>DRIVE</span></h2>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#events">Events</a>
+        </div>
+    </nav>
+
+    <div class="form-wrapper" data-aos="zoom-in">
+        <section class="form-glass">
+            <div class="section-header">
+                <span class="subtitle">Join the Movement</span>
+                <h2>Register for an Event</h2>
+                <p>Fill out the details below to secure your spot.</p>
+            </div>
+
+            <form onsubmit="submitForm(event)" class="modern-form">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                </div>
+
+                <div class="input-group">
+                    <select id="event" required>
+                        <option value="" disabled selected>Choose an Activity</option>
+                        <option>Tree Plantation 🌱</option>
+                        <option>Clean-Up Drive 🧹</option>
+                        <option>Recycling Workshop ♻️</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn primary full-width">Confirm Registration</button>
+            </form>
+
+            <p id="msg" class="success-msg"></p>
+        </section>
+    </div>
+
+    <section class="gallery-section" data-aos="fade-up">
+        <div class="section-header center">
+            <span class="subtitle">Impact</span>
+            <h2>Our Previous Drives</h2>
+        </div>
+        <div class="modern-gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Nature">
+                <div class="img-caption">Forest Restoration</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Mountain">
+                <div class="img-caption">Mountain Clean-up</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7" alt="Eco">
+                <div class="img-caption">Urban Greenery</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ECODRIVE 🌍 — Earth First.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        function submitForm(e) {
+            e.preventDefault();
+
+            let name = document.getElementById("name").value;
+            let eventName = document.getElementById("event").value;
+
+            if (name.length < 3) {
+                alert("Please enter a valid name (min 3 characters)");
+                return;
+            }
+
+            localStorage.setItem("username", name);
+            localStorage.setItem("event", eventName);
+
+            const msgElement = document.getElementById("msg");
+            msgElement.innerText = "✅ Successfully Registered for " + eventName;
+            msgElement.style.opacity = "1";
+
+            document.querySelector("form").reset();
+            
+            // Optional: Redirect back to home after 2 seconds to see the welcome message
+            setTimeout(() => {
+                window.location.href = "index.html";
+            }, 2000);
+        }
+    </script>
+</body>
+</html>
